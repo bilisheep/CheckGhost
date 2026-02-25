@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+.door_roi.json
+door_monitor.log
+door_monitor.pid

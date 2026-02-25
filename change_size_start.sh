@@ -1,0 +1,1 @@
+python3 door_monitor.py --reselect-roi --method baseline_diff --threshold 0.1 --rearm-threshold 0.01 --min-trigger-frames 2 --diff-pixel-threshold 15 --switch-cmd 'open -a "PyCharm"'
